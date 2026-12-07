@@ -1,0 +1,253 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 1rem 1.5rem;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.app-eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6b706b;
+  margin-bottom: 0.25rem;
+}
+
+.app-title {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #2c2e2c;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 0.85rem;
+  color: #6b706b;
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+  background-color: #ebe9e1;
+  color: #2c2e2c;
+}
+
+.nav-link--active {
+  background-color: #faf9f6;
+  border-color: #e2e0d8;
+  color: #2c2e2c;
+  font-weight: 500;
+}
+
+.card {
+  background-color: #faf9f6;
+  border: 1px solid #e2e0d8;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(44, 46, 44, 0.04);
+}
+
+.card-heading {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #2c2e2c;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #555955;
+  margin-bottom: 1.15rem;
+}
+
+.bmi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.bmi-table th,
+.bmi-table td {
+  text-align: left;
+  padding: 0.5rem 0.4rem;
+  border-bottom: 1px solid #e7e5dd;
+}
+
+.bmi-table th {
+  color: #6b706b;
+  font-weight: 500;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #3d403d;
+  margin-bottom: 0.4rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.95rem;
+  color: #2c2e2c;
+  background-color: #ffffff;
+  border: 1px solid #d8d5cc;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.form-input:focus,
+.form-select:focus {
+  border-color: #5c6f68;
+}
+
+.form-select {
+  width: 92px;
+  flex-shrink: 0;
+}
+
+.form-error {
+  background-color: #f3e8e6;
+  border: 1px solid #dfc5c0;
+  color: #78423a;
+  font-size: 0.85rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.btn--primary {
+  background-color: #5c6f68;
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background-color: #4a5a54;
+}
+
+.btn--secondary {
+  background-color: #ebe9e1;
+  border-color: #e2e0d8;
+  color: #2c2e2c;
+}
+
+.btn--secondary:hover {
+  background-color: #e0ddd3;
+}
+
+.result-box {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  background-color: #f0eee6;
+  border: 1px solid #e2e0d8;
+  border-radius: 12px;
+  margin-bottom: 1.15rem;
+}
+
+.result-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b706b;
+}
+
+.result-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 2.35rem;
+  font-weight: 600;
+  color: #2c2e2c;
+  margin: 0.25rem 0 0.6rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-badge--underweight {
+  background-color: #e3e8ec;
+  color: #415566;
+}
+
+.status-badge--normal {
+  background-color: #dfe8e2;
+  color: #365242;
+}
+
+.status-badge--overweight {
+  background-color: #efe7d6;
+  color: #6c572b;
+}
+
+.status-badge--obese {
+  background-color: #efe0dd;
+  color: #754038;
+}
+
+.result-meta {
+  font-size: 0.85rem;
+  color: #555955;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.app-footer {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #6b706b;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
